@@ -1,0 +1,5 @@
+data/*.csv
+data/*.json
+*.duckdb
+*.duckdb.wal
+__pycache__/
