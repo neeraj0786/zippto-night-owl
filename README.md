@@ -3,7 +3,7 @@
 India AI Open Round 2, Data Analyst (Build).
 
 - **Report (PDF):** [report/Zippto_Night_Owl_Report.pdf](report/Zippto_Night_Owl_Report.pdf) (source: `report/REPORT.md`)
-- **Live dashboard:** DASHBOARD_URL
+- **Live dashboard:** https://dyy8iuy5oit7i.cloudfront.net
 - **Answer table:** [results/answers.md](results/answers.md), each answer from `sql/qNN.sql`
 
 **Verdict:** night orders lose INR 24.4 each after rider, packaging and store-night costs (day orders earn INR 94.9). Free delivery lifts night orders by about 15%, mostly novelty, and deepens the loss. Keep night delivery only where it is close to break-even (Bengaluru, Mumbai) and drop free delivery.
